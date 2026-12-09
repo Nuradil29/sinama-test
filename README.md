@@ -16,7 +16,7 @@
 ## Жариялау (бір рет)
 
 1. **Cloudflare аккаунты.** cloudflare.com сайтында тегін тіркеліңіз.
-2. **Дерекқор.** Cloudflare бетінде: *Storage & Databases → D1 SQL Database → Create* → атауы `sinama-db` → *Create*. Ашылған беттегі **Database ID** мәнін көшіріп, `wrangler.jsonc` файлындағы `MUNDA_D1_ID_QOYYLADY` орнына қойыңыз.
+2. **Дерекқор.** Cloudflare бетінде: *Storage & Databases → D1 SQL Database → Create* → атауы `sinama-db` → *Create*. Ашылған беттегі **Database ID** мәнін көшіріп, `wrangler.jsonc` файлындағы `database_id` орнына қойыңыз.
 3. **Сайт.** *Workers & Pages → Create → Import a repository* → GitHub-ты қосып, осы репозиторийді таңдаңыз → *Deploy*. Cloudflare сайтты өзі жинап, `https://sinama-test.<сіздің-атыңыз>.workers.dev` мекенжайымен жариялайды.
 4. **Алғашқы баптау.** Сайтты ашыңыз да, мектеп атауы мен бас әкімшінің логин-паролін бірден енгізіңіз. (Бірінші енгізген адам бас әкімші болады, сондықтан бұл қадамды кешіктірмеңіз.)
 5. **Сұрақтар банкі.** *Сұрақтар банкі → Банкті импорттау* → `bank.json` файлын таңдаңыз.

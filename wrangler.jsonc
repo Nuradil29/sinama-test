@@ -13,7 +13,7 @@
     {
       "binding": "DB",
       "database_name": "sinama-db",
-      "database_id": "MUNDA_D1_ID_QOYYLADY"
+      "database_id": "f9322164-d1a4-475b-861b-495228f90194"
     }
   ],
   "observability": { "enabled": true }
